@@ -1,0 +1,24 @@
+name: Public documentation feedback
+description: Suggest a public-safe improvement to PytrelOpen documentation.
+title: "docs: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        PytrelOpen currently accepts public-facing documentation feedback only. Do not include code, project information, customer material, specifications, schedules, submittals, screenshots, pricing, catalog data, credentials, or unreleased intelligence.
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Feedback
+      description: Describe the public documentation change you suggest.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Public-release confirmation
+      options:
+        - label: I have not included confidential, customer, project-specific, licensed, technical, or unreleased material.
+          required: true
+        - label: I have read the Public Release Policy.
+          required: true
