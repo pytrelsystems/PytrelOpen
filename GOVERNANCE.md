@@ -2,7 +2,7 @@
 
 ## Maintainer responsibility
 
-PytrelOpen is maintained by Pytrel Systems. Maintainers are responsible for protecting the public-release boundary, reviewing public documentation, and approving any future release scope.
+PytrelOpen is maintained by Pytrel Systems LLC. Maintainers are responsible for protecting the public-release boundary, reviewing public documentation, and approving any future release scope.
 
 ## Release discipline
 

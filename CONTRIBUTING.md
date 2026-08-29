@@ -28,6 +28,6 @@ Do not submit or upload:
 
 ## Review and acceptance
 
-Pytrel Systems maintainers decide whether public documentation is appropriate for this repository. A submission may be declined, edited, or removed when it does not meet the public-release boundary.
+Pytrel Systems LLC maintainers decide whether public documentation is appropriate for this repository. A submission may be declined, edited, or removed when it does not meet the public-release boundary.
 
 By submitting a contribution, you agree that it may be incorporated under the repository’s [Apache License 2.0](LICENSE).

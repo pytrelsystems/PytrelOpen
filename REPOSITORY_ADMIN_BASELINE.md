@@ -1,6 +1,6 @@
 # Repository Administration Baseline
 
-This checklist is for Pytrel Systems repository administrators. It describes the GitHub controls that should accompany the public documentation release.
+This checklist is for Pytrel Systems LLC repository administrators. It describes the GitHub controls that should accompany the public documentation release.
 
 ## Main branch
 

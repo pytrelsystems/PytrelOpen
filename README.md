@@ -2,7 +2,7 @@
 
 > The public home for Pytrel’s future Division 8 intelligence framework.
 
-PytrelOpen is a public initiative from Pytrel Systems. It is being shaped for teams who work across construction specifications, door schedules, submittals, hardware scope, and labor planning—and who need clarity that can be reviewed, explained, and trusted.
+PytrelOpen is a public initiative from Pytrel Systems LLC. It is being shaped for teams who work across construction specifications, door schedules, submittals, hardware scope, and labor planning—and who need clarity that can be reviewed, explained, and trusted.
 
 This repository currently releases public-facing information only. It does **not** contain released code, an available product, an API, an integration service, customer material, project intelligence, catalog content, pricing, or labor-rate data.
 
@@ -64,4 +64,4 @@ Public feedback on the project’s purpose and documentation is welcome within t
 
 ## License
 
-The public material in this repository is licensed under the [Apache License 2.0](LICENSE). The license does not grant rights to Pytrel trademarks or to material that is not published in this repository.
+Copyright 2026 Pytrel Systems LLC. The public material in this repository is licensed under the [Apache License 2.0](LICENSE). The license does not grant rights to Pytrel trademarks or to material that is not published in this repository.
